@@ -1,6 +1,6 @@
-// 排卦系統 service worker（build 202612162030）
+// 排卦系統 service worker（build 202612231500）
 // 安裝時把整個 app 存進快取，之後一律快取優先，所以離線也能開。
-const CACHE = 'paigua-202612162030';
+const CACHE = 'paigua-202612231500';
 const ASSETS = ["./","./index.html","./manifest.webmanifest","./icon-192.png","./icon-512.png"];
 
 self.addEventListener('install', (event) => {
